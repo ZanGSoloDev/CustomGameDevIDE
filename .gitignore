@@ -1,0 +1,18 @@
+# Rust build output
+/target
+
+# Local settings (paths on this computer)
+/settings.local.json
+
+# Godot's generated files in the sample project
+.godot/
+*.uid
+*.import
+
+# Editors and system files
+.idea/
+.vs/
+.vscode/
+.claude/
+Thumbs.db
+.DS_Store
